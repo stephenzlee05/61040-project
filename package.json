@@ -1,18 +1,19 @@
 {
-  "name": "gemini-schedule-demo",
+  "name": "ai-routine-planner",
   "version": "1.0.0",
-  "description": "A demo application showing how to use Google's Gemini API to create student schedules",
-  "main": "dist/dayplanner-tests.js",
+  "description": "AI-augmented workout routine planner using Google's Gemini API",
+  "main": "dist/routine-planner-tests.js",
   "scripts": {
     "build": "tsc",
-    "start": "npm run build && node dist/dayplanner-tests.js",
-    "dev": "ts-node --transpile-only dayplanner-tests.ts",
-    "test": "npm run build && node dist/dayplanner-tests.js",
-    "manual": "npm run build && node -e \"require('./dist/dayplanner-tests.js').testManualScheduling()\"",
-    "llm": "npm run build && node -e \"require('./dist/dayplanner-tests.js').testLLMScheduling()\"",
-    "mixed": "npm run build && node -e \"require('./dist/dayplanner-tests.js').testMixedScheduling()\""
+    "start": "npm run build && node dist/routine-planner-tests.js",
+    "dev": "ts-node --transpile-only routine-planner-tests.ts",
+    "test": "npm run build && node dist/routine-planner-tests.js",
+    "manual": "npm run build && node -e \"require('./dist/routine-planner-tests.js').testManualWorkouts()\"",
+    "ai": "npm run build && node -e \"require('./dist/routine-planner-tests.js').testAIWorkouts()\"",
+    "mixed": "npm run build && node -e \"require('./dist/routine-planner-tests.js').testMixedWorkouts()\"",
+    "test:advanced": "npm run build && node dist/run-advanced-tests.js"
   },
-  "keywords": ["gemini", "ai", "schedule", "student", "demo", "typescript"],
+  "keywords": ["gemini", "ai", "workout", "fitness", "routine", "demo", "typescript"],
   "author": "Student Demo",
   "license": "MIT",
   "dependencies": {
@@ -24,3 +25,4 @@
     "ts-node": "^10.9.0"
   }
 }
+
